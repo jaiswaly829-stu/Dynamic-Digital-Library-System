@@ -1,0 +1,2 @@
+Artificial intelligence uses python and machine learning.
+Python is popular in AI.

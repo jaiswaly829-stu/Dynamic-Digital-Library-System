@@ -1,0 +1,4 @@
+Python is a powerful language.
+Python is easy to learn.
+Data structures are important.
+Python helps in data analysis.
